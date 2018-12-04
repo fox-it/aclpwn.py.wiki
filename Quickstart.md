@@ -10,7 +10,7 @@ Make sure you have a recent version of `impacket`, and to install the `python36`
 ## Finding your exploit path
 This quickstart assumes you already have BloodHound installed and running, and have imported the ACL data from the SharpHound data collector. You should have identified an ACL attack path you want to exploit, like the Exchange server privilege escalation shown below.
 
-[todo]
+![](exchange_privesc.png)
 
 Now the two important objects to keep in mind here are the starting point and ending point, in this example the `s2012exc` computer and the `testsegment.local` domain.
 
